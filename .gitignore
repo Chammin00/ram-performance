@@ -1,0 +1,11 @@
+# Logs & Reports
+*.log
+*.tmp
+*.csv
+
+# System & Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
